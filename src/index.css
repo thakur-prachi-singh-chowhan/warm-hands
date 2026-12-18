@@ -1,0 +1,980 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff8ef;
+  color: #30251f;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #fffaf4;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #30251f;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #e96d40;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #65574e;
+  font-weight: 600;
+}
+
+.nav-button,
+.primary-button {
+  display: inline-block;
+  background: #e96d40;
+  color: white;
+  padding: 16px 25px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.secondary-button {
+  display: inline-block;
+  padding: 16px 25px;
+  border: 1px solid #dfcbb9;
+  border-radius: 40px;
+  text-decoration: none;
+  color: #40332c;
+  font-weight: 700;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffe2ce;
+  padding: 12px 20px;
+  border-radius: 30px;
+  color: #a95131;
+  font-weight: 700;
+}
+
+/* HERO */
+
+.hero {
+  padding: 100px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  background: #fff3e6;
+  min-height: 650px;
+}
+
+.hero-content {
+  flex: 1.2;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 5.5vw, 76px);
+  line-height: 1.12;
+  margin: 40px 0 25px;
+}
+
+.hero-content h1 span,
+.section-heading h2 span,
+.volunteer-section h2 span {
+  color: #e96d40;
+}
+
+.hero-content>p {
+  color: #796b62;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.small-note {
+  margin-top: 35px;
+}
+
+/* ILLUSTRATION */
+
+.hero-illustration {
+  flex: 1;
+  min-height: 450px;
+  border-radius: 200px 200px 35px 35px;
+  background: #f3c6a6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 30px;
+}
+
+.sun {
+  font-size: 65px;
+}
+
+.scarf {
+  font-size: 120px;
+  margin: 20px 0;
+}
+
+.hero-illustration h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+}
+
+.hero-illustration p {
+  margin-top: 12px;
+  color: #70594b;
+}
+
+/* FIXED FLOATING CARD */
+
+.floating-card {
+  position: static;
+  margin-top: 25px;
+  align-self: center;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 20px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+/* HOW IT WORKS */
+
+.how-section {
+  padding: 100px 7%;
+  background: #fffaf4;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 43px;
+  margin: 20px 0;
+}
+
+.section-heading p {
+  color: #796b62;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.step-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+.step-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.step-card h3 {
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  color: #796b62;
+  line-height: 1.7;
+}
+
+/* REPORT FORM */
+
+.report-section {
+  padding: 100px 20px;
+  background: #fff3e6;
+}
+
+.report-form {
+  max-width: 620px;
+  margin: auto;
+  padding: 40px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px #00000008;
+}
+
+.report-form label {
+  display: block;
+  margin: 22px 0 10px;
+  font-weight: 700;
+}
+
+.report-form input,
+.report-form textarea,
+.report-form select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e5d8ca;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #fffdf9;
+  outline: none;
+}
+
+.report-form textarea {
+  resize: vertical;
+}
+
+.location-button {
+  margin-top: 12px;
+  padding: 12px 18px;
+  background: #fff0e4;
+  color: #bd5735;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.photo-preview img {
+  width: 180px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.submit-button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.success-message {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #e6f7e9;
+  color: #26743a;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.privacy-note {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+/* DASHBOARD */
+
+.dashboard-section {
+  padding: 100px 7%;
+  background: #fffaf4;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1050px;
+  margin: 45px auto;
+}
+
+.stat-card {
+  background: white;
+  padding: 30px 15px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.stat-card h2 {
+  font-size: 38px;
+  color: #e96d40;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  color: #796b62;
+  font-weight: 600;
+}
+
+.report-list {
+  max-width: 850px;
+  margin: auto;
+}
+
+.dashboard-card,
+.empty-state {
+  background: white;
+  padding: 30px;
+  margin-bottom: 22px;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+.dashboard-card h3 {
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-card>p {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.report-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.urgency,
+.status {
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.urgency.low {
+  background: #e2f5e5;
+  color: #28743c;
+}
+
+.urgency.medium {
+  background: #fff0c9;
+  color: #986900;
+}
+
+.urgency.high {
+  background: #ffe0d2;
+  color: #bd4b24;
+}
+
+.urgency.critical {
+  background: #ffdada;
+  color: #b00020;
+}
+
+.status.pending {
+  background: #fff0c9;
+  color: #986900;
+}
+
+.status.claimed {
+  background: #dceeff;
+  color: #24639b;
+}
+
+.status.helped {
+  background: #e2f5e5;
+  color: #28743c;
+}
+
+.claim-button,
+.helped-button {
+  padding: 14px 22px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 25px;
+  background: #e96d40;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.helped-button {
+  background: #398b57;
+}
+
+.completed-text {
+  color: #398b57;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.report-date,
+.report-photo {
+  color: #88796e;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* DASHBOARD PHOTOGRAPH */
+
+.dashboard-photo {
+  margin-top: 20px;
+}
+
+.dashboard-photo img {
+  width: 100%;
+  max-width: 350px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+/* VOLUNTEER SECTION */
+
+.volunteer-section {
+  padding: 90px 20px;
+  text-align: center;
+  background: #f8dfc9;
+}
+
+.volunteer-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.volunteer-section p {
+  margin-bottom: 30px;
+  color: #796b62;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #30251f;
+  color: white;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 65px 7%;
+    gap: 35px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-button {
+    padding: 12px 17px;
+    font-size: 13px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 55px 7%;
+  }
+
+  .hero-content h1 {
+    font-size: 43px;
+  }
+
+  .hero-illustration {
+    width: 100%;
+    min-height: 380px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .report-form {
+    padding: 23px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card h2 {
+    font-size: 30px;
+  }
+
+  .dashboard-card {
+    padding: 22px;
+  }
+
+  .volunteer-section h2 {
+    font-size: 34px;
+  }
+}
+
+/* INTERACTIVE MAP */
+
+.map-section {
+  max-width: 1050px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+.map-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.map-section>p {
+  color: #796b62;
+  margin-bottom: 25px;
+}
+
+.help-map {
+  width: 100%;
+  height: 420px;
+  border-radius: 15px;
+  z-index: 1;
+}
+
+.empty-map {
+  padding: 60px 20px;
+  background: #fff3e6;
+  border-radius: 15px;
+  text-align: center;
+  line-height: 2;
+  color: #796b62;
+}
+
+@media (max-width: 600px) {
+  .map-section {
+    padding: 18px;
+  }
+
+  .help-map {
+    height: 320px;
+  }
+}
+
+.volunteer-assignment {
+  background: #eaf5ff;
+  border-left: 4px solid #4389c7;
+  padding: 15px;
+  margin-top: 18px;
+  border-radius: 10px;
+  color: #315b7c;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* =================================
+   LIVE WEATHER SECTION
+================================= */
+
+.weather-section {
+  width: 100%;
+  padding: 85px 8%;
+  background: #fffaf3;
+  box-sizing: border-box;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #f1dfcb;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(100, 60, 30, 0.08);
+  box-sizing: border-box;
+}
+
+.weather-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.weather-top h2 {
+  color: #78452e;
+  margin-bottom: 8px;
+}
+
+.weather-top p {
+  color: #777;
+}
+
+.weather-refresh {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #fce9d7;
+  color: #a65330;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.weather-refresh:hover {
+  background: #f5d5b9;
+}
+
+.weather-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.temperature-display {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+.temperature-display h1 {
+  font-size: 68px;
+  color: #df7448;
+  margin-bottom: 8px;
+}
+
+.temperature-display p {
+  font-size: 21px;
+  color: #72503e;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 15px 0 25px;
+}
+
+.weather-detail {
+  text-align: center;
+  padding: 22px 10px;
+  background: #fff8ef;
+  border-radius: 14px;
+}
+
+.weather-detail span {
+  display: block;
+  font-size: 28px;
+}
+
+.weather-detail p {
+  font-size: 13px;
+  color: #777;
+  margin: 10px 0;
+}
+
+.weather-detail h3 {
+  color: #a65330;
+  font-size: 18px;
+}
+
+.cold-alert {
+  padding: 22px;
+  border-radius: 14px;
+  margin: 25px 0;
+}
+
+.cold-alert h3 {
+  margin-bottom: 10px;
+}
+
+.cold-alert p {
+  line-height: 1.7;
+}
+
+.critical-weather {
+  background: #ffe1df;
+  border: 1px solid #e9a5a0;
+  color: #a52b26;
+}
+
+.warning-weather {
+  background: #fff0d2;
+  border: 1px solid #edcf8d;
+  color: #96601d;
+}
+
+.normal-weather {
+  background: #e5f5e8;
+  border: 1px solid #b9dfc0;
+  color: #347448;
+}
+
+.weather-loading,
+.weather-error {
+  padding: 35px;
+  text-align: center;
+  color: #a65330;
+}
+
+.weather-credit {
+  font-size: 12px;
+  color: #888;
+  margin-top: 18px;
+  text-align: center;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+  .weather-section {
+    padding: 55px 5%;
+  }
+
+  .weather-card {
+    padding: 20px;
+  }
+
+  .weather-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .temperature-display h1 {
+    font-size: 50px;
+  }
+}
+
+/* SMART URGENCY ASSIST */
+
+.smart-assist {
+  margin: 22px 0;
+  padding: 22px;
+  background: #fff8ef;
+  border: 1px solid #f1d8bd;
+  border-radius: 16px;
+}
+
+.smart-assist-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.smart-assist-heading span {
+  font-size: 35px;
+}
+
+.smart-assist-heading h3 {
+  color: #a65330;
+  margin-bottom: 5px;
+}
+
+.smart-assist-heading p {
+  color: #777;
+  font-size: 13px;
+}
+
+.analyze-button {
+  width: 100%;
+  padding: 13px;
+  background: #a65330;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.analyze-button:hover {
+  background: #814027;
+}
+
+.suggestion-result {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #ead6c5;
+}
+
+.suggestion-result h3 {
+  margin-bottom: 12px;
+}
+
+.suggestion-result p {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.suggestion-result ul {
+  padding-left: 22px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.suggestion-result.critical {
+  border-left: 5px solid #c62828;
+}
+
+.suggestion-result.high {
+  border-left: 5px solid #e67e22;
+}
+
+.suggestion-result.medium {
+  border-left: 5px solid #d5a52b;
+}
+
+.apply-suggestion {
+  margin-top: 15px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #e87545;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.smart-disclaimer {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.recommendation-success {
+  margin-top: 14px;
+  padding: 13px;
+  background: #e5f5e8;
+  color: #28743c;
+  border: 1px solid #b9dfc0;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* MULTILINGUAL VOICE REPORTING */
+
+.voice-language-section {
+  margin: 15px 0;
+  padding: 18px;
+  background: #fff7ef;
+  border: 1px solid #f2d7c4;
+  border-radius: 12px;
+}
+
+.voice-language-section label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 700;
+}
+
+.voice-language-section select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e5c7b4;
+  border-radius: 8px;
+  background: white;
+  font-size: 15px;
+}
+
+.voice-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #e96d40;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.voice-button:hover {
+  background: #d95c30;
+}
+
+.voice-button:disabled {
+  background: #a7a7a7;
+  cursor: not-allowed;
+}
+
+.voice-language-section p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+}

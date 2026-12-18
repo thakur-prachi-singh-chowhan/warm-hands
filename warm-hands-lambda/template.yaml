@@ -1,0 +1,34 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+
+Description: Warm Hands - AWS Lambda Report Processing
+
+Globals:
+  Function:
+    Timeout: 10
+    MemorySize: 256
+
+Resources:
+  HelloWorldFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: hello-world/
+      Handler: app.lambdaHandler
+      Runtime: nodejs22.x
+      Architectures:
+        - x86_64
+      Events:
+        ReportsApi:
+          Type: Api
+          Properties:
+            Path: /reports
+            Method: post
+
+Outputs:
+  ReportsApi:
+    Description: Warm Hands Reports API
+    Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/Prod/reports"
+
+  LambdaFunction:
+    Description: Warm Hands Lambda Function ARN
+    Value: !GetAtt HelloWorldFunction.Arn
