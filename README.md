@@ -243,7 +243,7 @@ Our goal is to make community assistance more accessible, organized, and account
 
 ## 🎥 Project Demonstration
 
-Demo video: *Coming soon.*
+🎥 **Demo Video:** [Watch Warm Hands Demo](https://youtu.be/BvhVPp_8E1Y) 
 
 ---
 
